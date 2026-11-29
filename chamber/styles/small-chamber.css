@@ -707,6 +707,15 @@ footer section {
 .discover-grid {
   display: grid;
   gap: var(--spacing-large);
+  grid-template-areas:
+    "place1"
+    "place2"
+    "place3"
+    "place4"
+    "place5"
+    "place6"
+    "place7"
+    "place8";
 }
 
 .place-card {
@@ -757,18 +766,6 @@ footer section {
 
 
 /* Small screens: 320px–640px */
-
-.discover-grid {
-  grid-template-areas:
-    "place1"
-    "place2"
-    "place3"
-    "place4"
-    "place5"
-    "place6"
-    "place7"
-    "place8";
-}
 
 .place-card:nth-child(1) {
   grid-area: place1;
