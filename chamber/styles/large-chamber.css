@@ -9,7 +9,7 @@
   }
 
   header,
-  footer section {
+  footer {
     max-width: var(--width);
     margin: 0 auto;
   }
@@ -127,6 +127,31 @@
   .social {
     flex-wrap: nowrap;
     margin: 1rem 0;
+  }
+}
+
+
+@media screen and (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      "place1 place2 place3"
+      "place4 place5 place6"
+      "place7 place8 .";
+    align-items: start;
+  }
+}
+
+
+/* Image hover effect for devices with a hover pointer */
+
+@media (hover: hover) and (pointer: fine) {
+  .place-card img {
+    transition: transform 0.3s ease;
+  }
+
+  .place-card img:hover {
+    transform: scale(1.04);
   }
 }
 

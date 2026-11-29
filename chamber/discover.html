@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Discover | Goaso Chamber of Commerce</title>
+
+  <meta name="description" content="Explore interesting places, landmarks, institutions, and attractions in Goaso and its surrounding communities in Ghana.">
+  <meta name="author" content="Priscilla Gyasiwaa Sarpong">
+
+  <link rel="icon" href="images/favicon (1).ico" type="image/svg+xml">
+
+  <meta property="og:title" content="Discover | Goaso Chamber of Commerce">
+  <meta property="og:description" content="Discover interesting places and local attractions in Goaso and its surrounding communities.">
+  <meta property="og:image" content="https://psarpong-tech.github.io/wdd231/chamber/images/goaso-chamber.png">
+  <meta property="og:url" content="https://psarpong-tech.github.io/wdd231/chamber/discover.html">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small-chamber.css">
+  <link rel="stylesheet" href="styles/medium.css">
+  <link rel="stylesheet" href="styles/large-chamber.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/visitor-message.js" type="module"></script>
+  <script src="scripts/discover.js" type="module"></script>
+  <script src="scripts/getdates.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <img src="images/logo.svg" alt="Chamber logo" width="48" height="48">
+    <span>Goaso Chamber of Commerce</span>
+    <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false"></button>
+    <nav id="nav-bar" class="navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="discover.html" class="active">Discover</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Discover Goaso</h1>
+
+    <section class="discover-intro">
+      <p>
+        Explore the landmarks, natural attractions, institutions,
+        and hospitality destinations that make Goaso and its
+        surrounding communities unique.
+      </p>
+    </section>
+
+    <section class="visit-message" aria-live="polite">
+      <p id="visit-message"></p>
+    </section>
+
+    <section id="discover-grid" class="discover-grid" aria-label="Places of interest"></section>
+  </main>
+
+  <footer>
+    <section>
+      <div class="address">
+        <p><strong>Goaso Chamber of Commerce</strong></p>
+        <p>SSNIT Avenue</p>
+        <p>Goaso, Ghana</p>
+        <p>info@goasocc.gov</p>
+        <p>025-685-2276</p>
+      </div>
+
+      <div class="social">
+        <a href="https://facebook.com/priscillagyasiwaaofficial" target="_blank" rel="noopener noreferrer"><img src="images/facebook.svg" alt="Facebook" width="32" height="32"></a>
+        <a href="https://linkedin.com/priscillagyasiwaa" target="_blank" rel="noopener noreferrer"><img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32"></a>
+        <a href="https://github.com/psarpong-tech" target="_blank" rel="noopener noreferrer"><img src="images/github.svg" alt="Github" width="32" height="32"></a>
+      </div>
+
+      <div class="project-info">
+        <p>WDD231 Class Project</p>
+        <p>Priscilla Gyasiwaa Sarpong</p>
+        <p> ©️ <span id="currentyear"></span> Goaso Chamber of Commerce</p>
+        <p id="lastModified"></p>
+      </div>  
+    </section>
+  </footer>
+</body>
+</html>
+
