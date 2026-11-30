@@ -1,5 +1,5 @@
 const members = document.querySelector('#members');
-const levels = ['Member', 'Silver', 'Gold']; // membership 1, 2, 3
+const levels = ['Member', 'Silver', 'Gold']; 
 
 // Get the Members from members.json
 async function getMembers() {

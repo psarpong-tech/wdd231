@@ -1,4 +1,3 @@
-
 const visitMessage = document.querySelector("#visit-message");
 
 const millisecondsPerDay = 24 * 60 * 60 * 1000;

@@ -1,9 +1,4 @@
-/* ==============================
-  LARGE SCREEN STYLES
-================================= */
 @media screen and (min-width: 680px) {
-  /* Header and navigation */
-
   .hamburger {
     display: none;
   }
@@ -27,7 +22,6 @@
     padding: 0.75rem 1rem;
   }
 
-  /* List view */
   #members.list .member-card {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -112,7 +106,6 @@
     font-size: var(--spacing-large);
   }
 
-  /* Footer */
   footer {
     padding: var(--spacing-medium);
   }
@@ -130,9 +123,8 @@
   }
 }
 
-
 @media screen and (min-width: 1025px) {
-  .discover-grid {
+  .cards{
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-areas:
       "place1 place2 place3"
@@ -142,15 +134,16 @@
   }
 }
 
-
-/* Image hover effect for devices with a hover pointer */
-
 @media (hover: hover) and (pointer: fine) {
-  .place-card img {
+  .place-card img, 
+  .spotlight-content,
+  .hero-image .cta {
     transition: transform 0.3s ease;
   }
 
-  .place-card img:hover {
+  .place-card img:hover, 
+  .spotlight-content:hover,
+  .hero-image .cta:hover {
     transform: scale(1.04);
   }
 }

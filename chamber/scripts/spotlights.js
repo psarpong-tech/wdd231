@@ -1,4 +1,3 @@
-
 const spotlights = document.querySelector('#spotlights');
 const membersURL = 'data/members.json';
 

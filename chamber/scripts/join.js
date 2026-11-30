@@ -73,7 +73,6 @@ closeModal.addEventListener("click", () => {
     modal.close();
 });
 
-// Generate the current date and time
 const timestamp = document.querySelector("#timestamp");
 
 if (timestamp) {

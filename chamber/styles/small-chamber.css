@@ -1,8 +1,3 @@
-
-/* ==============================
-   1. CSS VARIABLES
-================================= */
-
 :root {
   --primary-color: #14304f;
   --secondary-color: #f2b134;
@@ -38,10 +33,6 @@ body {
 img {
   max-width: 100%;
 }
-
-/* ==============================
-   3. HEADER AND NAVIGATION
-================================= */
 
 header {
   display: flex;
@@ -84,8 +75,6 @@ header span {
   content: "\00D7";
 }
 
-/**************** NAVIGATION ********************/
-
 .navigation {
   display: none;
   width: 100%;
@@ -117,9 +106,6 @@ header span {
   color: var(--primary-color);
 }
 
-/* ==============================
-   4. MAIN CONTENT
-================================= */
 main {
   max-width: var(--width);
   margin: 0 auto;
@@ -130,12 +116,6 @@ h1 {
   margin: 0 0 var(--spacing-medium);
   color: var(--primary-color);
 }
-
-/* ================================
-DIRECTORY PAGE
-===================================*/
-
-/* GRID AND LIST TOGGLE */
 
 main button {
   padding: 0.6rem 1.5rem;
@@ -164,14 +144,11 @@ main button:hover {
   margin: var(--spacing-large) 0;
 }
 
-/* MEMBERS CONTAINER */
 #members {
   display: grid;
   gap: var(--spacing-medium);
   padding: var(--spacing-medium);
 }
-
-/* Grid view */
 
 #members.grid {
   grid-template-columns: repeat(
@@ -179,8 +156,6 @@ main button:hover {
     minmax(min(100%, 300px), 1fr)
   );
 }
-
-/* BUSINESS CARDS */
 
 .member-card {
   padding: var(--spacing-medium);
@@ -208,7 +183,6 @@ main button:hover {
   color: #1c1b1b;
 }
 
-/* Image and business information */
 .card-content {
   display: grid;
   grid-template-columns: 96px minmax(0, 1fr);
@@ -248,7 +222,6 @@ main button:hover {
   text-decoration: underline;
 }
 
-/* LIST VIEW */
 #members.list {
   display: flex;
   flex-direction: column;
@@ -267,11 +240,6 @@ main button:hover {
   background: var(--background);
 }
 
-/*==================================
-HOMEPAGE
-====================================*/
-
-/* Hero section */
 .hero-image {
   position: relative;
   border: 1px solid var(--border);
@@ -312,8 +280,6 @@ HOMEPAGE
   background-color: var(--accent2);
   color: var(--primary-color);
 }
-
-/* CURRENT EVENTS */
 
 #current-events,
 #spotlights {
@@ -361,8 +327,6 @@ border: 1px solid var(--border);
   line-height: 1.5;
 }
 
-/* Current weather & Forecast */
-/* Current weather */
 #current-weather {
   background-color: var(--background);
   padding: 1.2rem;
@@ -394,7 +358,6 @@ border: 1px solid var(--border);
   font-weight: 500;
 }
 
-/* Three-day forecast */
 #current-weather h3,
 #member-details p{
   color: var(--primary-color);
@@ -426,7 +389,6 @@ border: 1px solid var(--border);
   margin: 0 0 var(--spacing-small);
 }
 
-/* Low and High temperatures */
 .temperatures {
   display: flex;
   justify-content: center;
@@ -438,15 +400,11 @@ border: 1px solid var(--border);
   font-size: 0.9rem;
 }
 
-/* Forecast Icons */
 .forecast-card img {
   width: 70px;
   height: 70px;
   object-fit: contain;
 }
-
-
-/* BUSINESS SPOTLIGHTS */
 
 .spotlight-content {
   display: flex;
@@ -488,11 +446,6 @@ border: 1px solid var(--border);
   padding: var(--spacing-medium);
 }
 
-/* ==============================
-   JOIN PAGE
-================================= */
-
-/* Form and membership layout */
 .join-container {
   display: grid;
   gap: var(--spacing-large);
@@ -510,7 +463,6 @@ border: 1px solid var(--border);
   color: var(--primary-color);
 }
 
-/* Application form */
 .join-form form {
   display: flex;
   flex-direction: column;
@@ -571,7 +523,6 @@ border: 1px solid var(--border);
   color: var(--text);
 }
 
-/* Membership cards */
 #membership-container {
   display: grid;
   gap: var(--spacing-small);
@@ -605,7 +556,6 @@ border: 1px solid var(--border);
   margin-top: var(--spacing-small);
 }
 
-/* Membership dialog */
 #level-modal {
   width: min(90%, 500px);
   margin: auto;
@@ -646,11 +596,6 @@ border: 1px solid var(--border);
   }
 }
 
-
-/* ==============================
-   9. FOOTER
-================================= */
-
 footer section {
   display: flex;
   flex-direction: column;
@@ -678,12 +623,7 @@ footer section {
   height: 32px;
 }
 
-
-/* ==============================
-   DISCOVER PAGE
-================================= */
-
-.discover-intro {
+.page-intro {
   margin-bottom: var(--spacing-large);
   padding: var(--spacing-medium);
   background: var(--accent3);
@@ -702,9 +642,7 @@ footer section {
   font-weight: bold;
 }
 
-/* Discover cards */
-
-.discover-grid {
+.cards {
   display: grid;
   gap: var(--spacing-large);
   grid-template-areas:
@@ -764,8 +702,6 @@ footer section {
   width: 100%;
 }
 
-
-/* Small screens: 320px–640px */
 
 .place-card:nth-child(1) {
   grid-area: place1;
